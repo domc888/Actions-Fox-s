@@ -1,0 +1,18 @@
+name: ActionsFoxs
+version: 1.0.0
+main: com.actionsfoxs.ActionsFoxsPlugin
+api-version: '1.21'
+description: Tame foxes with 1 sweet berry. They follow you like dogs, pick up items and fight with the weapon they hold for player damage.
+commands:
+  actionsfox:
+    description: Manage your tamed foxes
+    usage: /actionsfox <sit|stand|list|release|give|info> [player]
+    permission: actionsfoxs.use
+  fox:
+    description: Alias for actionsfox
+    usage: /fox <sit|stand|list|release|give|info> [player]
+    permission: actionsfoxs.use
+permissions:
+  actionsfoxs.use:
+    description: Use Actions Fox's
+    default: true
